@@ -1,0 +1,40 @@
+14:14:35 START SAN+NAU/NMU/div prototype; san.py imported frozen, not modified
+14:14:35 GRADCHECK max_err=3.50e-10 (finite differences)
+14:14:35 DATA train n=2000 flight/hotel €50-200 nights1-5 budget €300-900; SAN vec dim=32 frozen untrained
+14:14:35 MODEL SAN+NALU params=102
+14:14:35 TRAIN SAN+NALU epoch=1 loss=49.663054
+14:14:40 TRAIN SAN+NALU epoch=1000 loss=0.258243
+14:14:44 TRAIN SAN+NALU epoch=2000 loss=0.175600
+14:14:48 TRAIN SAN+NALU epoch=3000 loss=0.074711
+14:14:52 TRAIN SAN+NALU epoch=4000 loss=0.020698
+14:14:56 TRAIN SAN+NALU epoch=5000 loss=0.006596
+14:15:01 TRAIN SAN+NALU epoch=6000 loss=0.003354
+14:15:05 TRAIN SAN+NALU epoch=7000 loss=0.001895
+14:15:09 TRAIN SAN+NALU epoch=8000 loss=0.001262
+14:15:10 EVAL SAN+NALU in-range tot_MAE=€0.1233 exact_cent=0.045 exact_eur=1.000 rem_MAE=€0.7855 ratio_MAE=0.000189 acc_over_budget=0.995 acc_update=1.000
+14:15:10 EVAL SAN+NALU extrapolate-x5 tot_MAE=€0.6154 exact_cent=0.013 exact_eur=0.812 rem_MAE=€9.5108 ratio_MAE=0.000211 acc_over_budget=0.995 acc_update=0.816
+14:15:10 EVAL SAN+NALU extrapolate-x20 tot_MAE=€2.4679 exact_cent=0.004 exact_eur=0.225 rem_MAE=€45.0341 ratio_MAE=0.000217 acc_over_budget=0.995 acc_update=0.806
+14:15:10 LEARNED nmu_gates=[[0.0, 1.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0]] (slots flight,hotel,nights,budget,flight_old,hotel_old,noise,noise)
+14:15:10 LEARNED nau_tot=[[1.0, 0.001, 0.0, -0.001, 0.001, -0.0, 0.0, 0.0, 1.0]] over [x..., hotel*nights]
+14:15:10 LEARNED nau_rem=[[-0.026, 0.002, -0.008, 1.0, 0.028, -0.014, 0.005, 0.001, 0.006, -1.0]] over [x..., m, tot]
+14:15:10 LEARNED nau_delta=[[0.008, 1.0, 0.002, 0.003, 0.001, -1.0, 0.002, 0.002]]
+14:15:10 SNAP weights rounded to {-1,0,1}, gates to {0,1}
+14:15:11 EVAL SAN+NALU-snapped in-range tot_MAE=€0.0000 exact_cent=1.000 exact_eur=1.000 rem_MAE=€0.0000 ratio_MAE=0.000081 acc_over_budget=0.997 acc_update=1.000
+14:15:11 EVAL SAN+NALU-snapped extrapolate-x5 tot_MAE=€0.0000 exact_cent=1.000 exact_eur=1.000 rem_MAE=€0.0000 ratio_MAE=0.000016 acc_over_budget=1.000 acc_update=1.000
+14:15:11 EVAL SAN+NALU-snapped extrapolate-x20 tot_MAE=€0.0000 exact_cent=1.000 exact_eur=1.000 rem_MAE=€0.0000 ratio_MAE=0.000004 acc_over_budget=1.000 acc_update=1.000
+14:15:11 TIMING SAN+NALU forward=280us/row (excl. SAN encode), model_tokens=0
+14:15:11 MODEL MLP-baseline params=901
+14:15:11 TRAIN MLP-baseline epoch=1 loss=36.278302
+14:15:19 TRAIN MLP-baseline epoch=1000 loss=0.274515
+14:15:26 TRAIN MLP-baseline epoch=2000 loss=0.048945
+14:15:33 TRAIN MLP-baseline epoch=3000 loss=0.016321
+14:15:40 TRAIN MLP-baseline epoch=4000 loss=0.009494
+14:15:47 TRAIN MLP-baseline epoch=5000 loss=0.010512
+14:15:54 TRAIN MLP-baseline epoch=6000 loss=0.004534
+14:16:01 TRAIN MLP-baseline epoch=7000 loss=0.004630
+14:16:08 TRAIN MLP-baseline epoch=8000 loss=0.002586
+14:16:08 EVAL MLP-baseline in-range tot_MAE=€2.2773 exact_cent=0.001 exact_eur=0.276 rem_MAE=€2.4493 ratio_MAE=0.011984 acc_over_budget=0.986 acc_update=1.000
+14:16:08 EVAL MLP-baseline extrapolate-x5 tot_MAE=€1391.7999 exact_cent=0.000 exact_eur=0.000 rem_MAE=€958.4172 ratio_MAE=0.299443 acc_over_budget=0.859 acc_update=0.860
+14:16:09 EVAL MLP-baseline extrapolate-x20 tot_MAE=€8855.1986 exact_cent=0.000 exact_eur=0.000 rem_MAE=€4873.8779 ratio_MAE=0.479841 acc_over_budget=0.800 acc_update=0.787
+14:16:09 EVAL pandas/NumPy-layer extrapolate-x20 tot_MAE=€0.000000 exact_cent=1.000 time=1.1us/row tokens=0 (external tool, hand-written formula)
+14:16:09 DONE wall=94.2s

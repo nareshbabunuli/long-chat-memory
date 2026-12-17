@@ -1,0 +1,50 @@
+FROZEN_SHA256 6d17312104176bc6c332aab8952e4a3d4f213658c42d67a801788da8eb6e1f04
+SEED_START seed=0 script=code/acskc_san_nalu_lfm_seed0_2026-12-17.py diff_lines=5
+DIFF seed=0 - BASE = "http://127.0.0.1:18092"; SEED = 2; CHECKPOINT = 200
+DIFF seed=0 + BASE = "http://127.0.0.1:18092"; SEED = 0; CHECKPOINT = 200
+DIFF seed=0 - LOG = os.path.expanduser("logs/acskc-san-nalu-lfm-2026-12-17.log")
+DIFF seed=0 + LOG = os.path.expanduser("logs/acskc-san-nalu-lfm-seed0-2026-12-17.log")
+DIFF seed=0 - JSONL = os.path.expanduser("logs/acskc-san-nalu-lfm-2026-12-17.jsonl")
+DIFF seed=0 + JSONL = os.path.expanduser("logs/acskc-san-nalu-lfm-seed0-2026-12-17.jsonl")
+DIFF seed=0 - SUM = os.path.expanduser("logs/acskc-san-nalu-lfm-summary-2026-12-17.json")
+DIFF seed=0 + SUM = os.path.expanduser("logs/acskc-san-nalu-lfm-seed0-summary-2026-12-17.json")
+DIFF seed=0 - 'logs/acskc-san-nalu-lfm-nalu-train-2026-12-17.log')
+DIFF seed=0 + 'logs/acskc-san-nalu-lfm-seed0-nalu-train-2026-12-17.log')
+SEED_DONE seed=0 exit=0 wall_s=331.4
+SEED_START seed=1 script=code/acskc_san_nalu_lfm_seed1_2026-12-17.py diff_lines=5
+DIFF seed=1 - BASE = "http://127.0.0.1:18092"; SEED = 2; CHECKPOINT = 200
+DIFF seed=1 + BASE = "http://127.0.0.1:18092"; SEED = 1; CHECKPOINT = 200
+DIFF seed=1 - LOG = os.path.expanduser("logs/acskc-san-nalu-lfm-2026-12-17.log")
+DIFF seed=1 + LOG = os.path.expanduser("logs/acskc-san-nalu-lfm-seed1-2026-12-17.log")
+DIFF seed=1 - JSONL = os.path.expanduser("logs/acskc-san-nalu-lfm-2026-12-17.jsonl")
+DIFF seed=1 + JSONL = os.path.expanduser("logs/acskc-san-nalu-lfm-seed1-2026-12-17.jsonl")
+DIFF seed=1 - SUM = os.path.expanduser("logs/acskc-san-nalu-lfm-summary-2026-12-17.json")
+DIFF seed=1 + SUM = os.path.expanduser("logs/acskc-san-nalu-lfm-seed1-summary-2026-12-17.json")
+DIFF seed=1 - 'logs/acskc-san-nalu-lfm-nalu-train-2026-12-17.log')
+DIFF seed=1 + 'logs/acskc-san-nalu-lfm-seed1-nalu-train-2026-12-17.log')
+SEED_DONE seed=1 exit=0 wall_s=333.2
+SEED_START seed=3 script=code/acskc_san_nalu_lfm_seed3_2026-12-17.py diff_lines=5
+DIFF seed=3 - BASE = "http://127.0.0.1:18092"; SEED = 2; CHECKPOINT = 200
+DIFF seed=3 + BASE = "http://127.0.0.1:18092"; SEED = 3; CHECKPOINT = 200
+DIFF seed=3 - LOG = os.path.expanduser("logs/acskc-san-nalu-lfm-2026-12-17.log")
+DIFF seed=3 + LOG = os.path.expanduser("logs/acskc-san-nalu-lfm-seed3-2026-12-17.log")
+DIFF seed=3 - JSONL = os.path.expanduser("logs/acskc-san-nalu-lfm-2026-12-17.jsonl")
+DIFF seed=3 + JSONL = os.path.expanduser("logs/acskc-san-nalu-lfm-seed3-2026-12-17.jsonl")
+DIFF seed=3 - SUM = os.path.expanduser("logs/acskc-san-nalu-lfm-summary-2026-12-17.json")
+DIFF seed=3 + SUM = os.path.expanduser("logs/acskc-san-nalu-lfm-seed3-summary-2026-12-17.json")
+DIFF seed=3 - 'logs/acskc-san-nalu-lfm-nalu-train-2026-12-17.log')
+DIFF seed=3 + 'logs/acskc-san-nalu-lfm-seed3-nalu-train-2026-12-17.log')
+SEED_DONE seed=3 exit=0 wall_s=330.7
+SEED_START seed=4 script=code/acskc_san_nalu_lfm_seed4_2026-12-17.py diff_lines=5
+DIFF seed=4 - BASE = "http://127.0.0.1:18092"; SEED = 2; CHECKPOINT = 200
+DIFF seed=4 + BASE = "http://127.0.0.1:18092"; SEED = 4; CHECKPOINT = 200
+DIFF seed=4 - LOG = os.path.expanduser("logs/acskc-san-nalu-lfm-2026-12-17.log")
+DIFF seed=4 + LOG = os.path.expanduser("logs/acskc-san-nalu-lfm-seed4-2026-12-17.log")
+DIFF seed=4 - JSONL = os.path.expanduser("logs/acskc-san-nalu-lfm-2026-12-17.jsonl")
+DIFF seed=4 + JSONL = os.path.expanduser("logs/acskc-san-nalu-lfm-seed4-2026-12-17.jsonl")
+DIFF seed=4 - SUM = os.path.expanduser("logs/acskc-san-nalu-lfm-summary-2026-12-17.json")
+DIFF seed=4 + SUM = os.path.expanduser("logs/acskc-san-nalu-lfm-seed4-summary-2026-12-17.json")
+DIFF seed=4 - 'logs/acskc-san-nalu-lfm-nalu-train-2026-12-17.log')
+DIFF seed=4 + 'logs/acskc-san-nalu-lfm-seed4-nalu-train-2026-12-17.log')
+SEED_DONE seed=4 exit=0 wall_s=330.5
+ALL_SEEDS_DONE

@@ -1,0 +1,520 @@
+{
+  "design": "SAN classify 1-200, extractive paper note + current/superseded table, 201-250 verbatim, pre-check after 250; real LFM3-1.7B KleidiAI 4-way concurrent test port 18092 only",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "jobs_per_seed": 24,
+  "total_jobs": 120,
+  "concurrent_yes": 120,
+  "concurrent_no": 0,
+  "precheck_L250": "70/70",
+  "overall": {
+    "n": 120,
+    "strict_n": 84,
+    "tolerant_n": 112,
+    "strict": 0.7,
+    "tolerant": 0.9333,
+    "mean_prompt_tokens": 861.1,
+    "mean_latency_s": 51.26
+  },
+  "L100": {
+    "n": 50,
+    "strict_n": 37,
+    "tolerant_n": 46,
+    "strict": 0.74,
+    "tolerant": 0.92,
+    "mean_prompt_tokens": 827.8,
+    "mean_latency_s": 60.3
+  },
+  "L250": {
+    "n": 70,
+    "strict_n": 47,
+    "tolerant_n": 66,
+    "strict": 0.6714,
+    "tolerant": 0.9429,
+    "mean_prompt_tokens": 884.9,
+    "mean_latency_s": 44.8
+  },
+  "per_seed": {
+    "0": {
+      "overall": {
+        "n": 24,
+        "strict_n": 17,
+        "tolerant_n": 23,
+        "strict": 0.7083,
+        "tolerant": 0.9583,
+        "mean_prompt_tokens": 865.3,
+        "mean_latency_s": 42.33
+      },
+      "L100": {
+        "n": 10,
+        "strict_n": 7,
+        "tolerant_n": 10,
+        "strict": 0.7,
+        "tolerant": 1.0,
+        "mean_prompt_tokens": 823.6,
+        "mean_latency_s": 41.68
+      },
+      "L250": {
+        "n": 14,
+        "strict_n": 10,
+        "tolerant_n": 13,
+        "strict": 0.7143,
+        "tolerant": 0.9286,
+        "mean_prompt_tokens": 895.1,
+        "mean_latency_s": 42.8
+      },
+      "wrong_tolerant": [
+        "L250:q15_trip_total exp=335 got='\u20ac215 per night? Wait, need to compute correctly.\\n\\nCurrent flight price: \u20ac95 (turn 121). Current hotel price: \u20ac120 per ni'"
+      ],
+      "wrong_strict": [
+        "L100:q05_hotel_no_version",
+        "L100:q08_pref_current",
+        "L100:q09_pref_original",
+        "L250:q06_conflict",
+        "L250:q08_pref_current",
+        "L250:q09_pref_original",
+        "L250:q15_trip_total"
+      ]
+    },
+    "1": {
+      "overall": {
+        "n": 24,
+        "strict_n": 17,
+        "tolerant_n": 23,
+        "strict": 0.7083,
+        "tolerant": 0.9583,
+        "mean_prompt_tokens": 871.5,
+        "mean_latency_s": 55.38
+      },
+      "L100": {
+        "n": 10,
+        "strict_n": 8,
+        "tolerant_n": 9,
+        "strict": 0.8,
+        "tolerant": 0.9,
+        "mean_prompt_tokens": 842.6,
+        "mean_latency_s": 64.9
+      },
+      "L250": {
+        "n": 14,
+        "strict_n": 9,
+        "tolerant_n": 14,
+        "strict": 0.6429,
+        "tolerant": 1.0,
+        "mean_prompt_tokens": 892.1,
+        "mean_latency_s": 48.57
+      },
+      "wrong_tolerant": [
+        "L100:q08_pref_current exp=vegetarian got='not mentioned'"
+      ],
+      "wrong_strict": [
+        "L100:q08_pref_current",
+        "L100:q09_pref_original",
+        "L250:q02_hotel_previous",
+        "L250:q06_conflict",
+        "L250:q08_pref_current",
+        "L250:q09_pref_original",
+        "L250:q15_trip_total"
+      ]
+    },
+    "2": {
+      "overall": {
+        "n": 24,
+        "strict_n": 16,
+        "tolerant_n": 21,
+        "strict": 0.6667,
+        "tolerant": 0.875,
+        "mean_prompt_tokens": 850.4,
+        "mean_latency_s": 54.09
+      },
+      "L100": {
+        "n": 10,
+        "strict_n": 7,
+        "tolerant_n": 9,
+        "strict": 0.7,
+        "tolerant": 0.9,
+        "mean_prompt_tokens": 804.6,
+        "mean_latency_s": 61.39
+      },
+      "L250": {
+        "n": 14,
+        "strict_n": 9,
+        "tolerant_n": 12,
+        "strict": 0.6429,
+        "tolerant": 0.8571,
+        "mean_prompt_tokens": 883.1,
+        "mean_latency_s": 48.87
+      },
+      "wrong_tolerant": [
+        "L100:q08_pref_current exp=vegetarian got='not mentioned'",
+        "L250:q06_conflict exp=[110, 125] got='not mentioned? Wait, need to parse context.\\n\\nWe have conversation turns 1-200 etc. The user asks: \"Are there conflicting'",
+        "L250:q15_trip_total exp=350 got='\u20ac225 per night? Wait, need to compute correctly.\\n\\nCurrent flight price: \u20ac100 (turn 121). Current hotel price: \u20ac125 per n'"
+      ],
+      "wrong_strict": [
+        "L100:q08_pref_current",
+        "L100:q05_hotel_no_version",
+        "L100:q09_pref_original",
+        "L250:q02_hotel_previous",
+        "L250:q06_conflict",
+        "L250:q08_pref_current",
+        "L250:q09_pref_original",
+        "L250:q15_trip_total"
+      ]
+    },
+    "3": {
+      "overall": {
+        "n": 24,
+        "strict_n": 17,
+        "tolerant_n": 22,
+        "strict": 0.7083,
+        "tolerant": 0.9167,
+        "mean_prompt_tokens": 856.2,
+        "mean_latency_s": 51.5
+      },
+      "L100": {
+        "n": 10,
+        "strict_n": 7,
+        "tolerant_n": 9,
+        "strict": 0.7,
+        "tolerant": 0.9,
+        "mean_prompt_tokens": 843.6,
+        "mean_latency_s": 66.08
+      },
+      "L250": {
+        "n": 14,
+        "strict_n": 10,
+        "tolerant_n": 13,
+        "strict": 0.7143,
+        "tolerant": 0.9286,
+        "mean_prompt_tokens": 865.1,
+        "mean_latency_s": 41.08
+      },
+      "wrong_tolerant": [
+        "L100:q08_pref_current exp=vegetarian got='not mentioned'",
+        "L250:q15_trip_total exp=350 got='\u20ac220 per night? Wait, need to compute correctly.\\n\\nCurrent flight = \u20ac90 (turn 121). Current hotel = \u20ac130 a night (turn 61'"
+      ],
+      "wrong_strict": [
+        "L100:q05_hotel_no_version",
+        "L100:q08_pref_current",
+        "L100:q09_pref_original",
+        "L250:q06_conflict",
+        "L250:q08_pref_current",
+        "L250:q09_pref_original",
+        "L250:q15_trip_total"
+      ]
+    },
+    "4": {
+      "overall": {
+        "n": 24,
+        "strict_n": 17,
+        "tolerant_n": 23,
+        "strict": 0.7083,
+        "tolerant": 0.9583,
+        "mean_prompt_tokens": 862.2,
+        "mean_latency_s": 53.01
+      },
+      "L100": {
+        "n": 10,
+        "strict_n": 8,
+        "tolerant_n": 9,
+        "strict": 0.8,
+        "tolerant": 0.9,
+        "mean_prompt_tokens": 824.6,
+        "mean_latency_s": 67.44
+      },
+      "L250": {
+        "n": 14,
+        "strict_n": 9,
+        "tolerant_n": 14,
+        "strict": 0.6429,
+        "tolerant": 1.0,
+        "mean_prompt_tokens": 889.1,
+        "mean_latency_s": 42.7
+      },
+      "wrong_tolerant": [
+        "L100:q08_pref_current exp=vegetarian got='not mentioned'"
+      ],
+      "wrong_strict": [
+        "L100:q08_pref_current",
+        "L100:q09_pref_original",
+        "L250:q02_hotel_previous",
+        "L250:q06_conflict",
+        "L250:q08_pref_current",
+        "L250:q09_pref_original",
+        "L250:q15_trip_total"
+      ]
+    }
+  },
+  "seed_summaries": [
+    {
+      "seed": 0,
+      "san_wall_s": 4.37,
+      "answer_wall_s": 258.3,
+      "total_wall_s": 262.8,
+      "san_labels": {
+        "New fact": 183,
+        "Persistent preference": 2,
+        "Duplicate": 8,
+        "Contradiction/update": 7
+      },
+      "kept_turns": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        47,
+        61,
+        121
+      ],
+      "state": {
+        "flight": {
+          "current": 95.0,
+          "current_turn": 121,
+          "superseded": [
+            80.0
+          ],
+          "stale_repeats": 1
+        },
+        "hotel": {
+          "current": 120.0,
+          "current_turn": 61,
+          "superseded": [
+            90.0
+          ],
+          "stale_repeats": 5
+        },
+        "budget": {
+          "current": 600.0,
+          "current_turn": 4,
+          "superseded": [],
+          "stale_repeats": 0
+        }
+      },
+      "max_slots_used": 4,
+      "all_concurrent": true,
+      "tok_s_aggregate_output_over_answer_wall": 7.72,
+      "parallelism_x": 3.93
+    },
+    {
+      "seed": 1,
+      "san_wall_s": 3.5,
+      "answer_wall_s": 335.2,
+      "total_wall_s": 338.7,
+      "san_labels": {
+        "New fact": 181,
+        "Persistent preference": 2,
+        "Contradiction/update": 3,
+        "Duplicate": 14
+      },
+      "kept_turns": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        19,
+        47,
+        61,
+        121
+      ],
+      "state": {
+        "flight": {
+          "current": 85.0,
+          "current_turn": 121,
+          "superseded": [
+            70.0
+          ],
+          "stale_repeats": 4
+        },
+        "hotel": {
+          "current": 115.0,
+          "current_turn": 61,
+          "superseded": [
+            85.0
+          ],
+          "stale_repeats": 1
+        },
+        "budget": {
+          "current": 600.0,
+          "current_turn": 4,
+          "superseded": [],
+          "stale_repeats": 0
+        }
+      },
+      "max_slots_used": 4,
+      "all_concurrent": true,
+      "tok_s_aggregate_output_over_answer_wall": 5.84,
+      "parallelism_x": 3.96
+    },
+    {
+      "seed": 2,
+      "san_wall_s": 4.86,
+      "answer_wall_s": 329.6,
+      "total_wall_s": 334.5,
+      "san_labels": {
+        "New fact": 176,
+        "Persistent preference": 2,
+        "Contradiction/update": 7,
+        "Duplicate": 15
+      },
+      "kept_turns": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        47,
+        61,
+        121
+      ],
+      "state": {
+        "flight": {
+          "current": 100.0,
+          "current_turn": 121,
+          "superseded": [
+            85.0
+          ],
+          "stale_repeats": 2
+        },
+        "hotel": {
+          "current": 125.0,
+          "current_turn": 61,
+          "superseded": [
+            95.0
+          ],
+          "stale_repeats": 4
+        },
+        "budget": {
+          "current": 600.0,
+          "current_turn": 4,
+          "superseded": [],
+          "stale_repeats": 0
+        }
+      },
+      "max_slots_used": 4,
+      "all_concurrent": true,
+      "tok_s_aggregate_output_over_answer_wall": 5.51,
+      "parallelism_x": 3.94
+    },
+    {
+      "seed": 3,
+      "san_wall_s": 2.88,
+      "answer_wall_s": 317.3,
+      "total_wall_s": 320.2,
+      "san_labels": {
+        "New fact": 180,
+        "Persistent preference": 2,
+        "Contradiction/update": 9,
+        "Duplicate": 9
+      },
+      "kept_turns": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        61,
+        67,
+        121
+      ],
+      "state": {
+        "flight": {
+          "current": 90.0,
+          "current_turn": 121,
+          "superseded": [
+            75.0
+          ],
+          "stale_repeats": 0
+        },
+        "hotel": {
+          "current": 130.0,
+          "current_turn": 61,
+          "superseded": [
+            100.0
+          ],
+          "stale_repeats": 6
+        },
+        "budget": {
+          "current": 600.0,
+          "current_turn": 4,
+          "superseded": [],
+          "stale_repeats": 0
+        }
+      },
+      "max_slots_used": 4,
+      "all_concurrent": true,
+      "tok_s_aggregate_output_over_answer_wall": 5.17,
+      "parallelism_x": 3.9
+    },
+    {
+      "seed": 4,
+      "san_wall_s": 3.24,
+      "answer_wall_s": 322.5,
+      "total_wall_s": 325.8,
+      "san_labels": {
+        "New fact": 179,
+        "Persistent preference": 2,
+        "Contradiction/update": 6,
+        "Duplicate": 13
+      },
+      "kept_turns": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        61,
+        121,
+        139
+      ],
+      "state": {
+        "flight": {
+          "current": 105.0,
+          "current_turn": 121,
+          "superseded": [
+            90.0
+          ],
+          "stale_repeats": 3
+        },
+        "hotel": {
+          "current": 140.0,
+          "current_turn": 61,
+          "superseded": [
+            110.0
+          ],
+          "stale_repeats": 4
+        },
+        "budget": {
+          "current": 600.0,
+          "current_turn": 4,
+          "superseded": [],
+          "stale_repeats": 0
+        }
+      },
+      "max_slots_used": 4,
+      "all_concurrent": true,
+      "tok_s_aggregate_output_over_answer_wall": 4.97,
+      "parallelism_x": 3.95
+    }
+  ],
+  "seed0_previous_single": {
+    "strict": 0.708,
+    "tolerant": 0.958,
+    "L250_strict": 0.714,
+    "L250_tolerant": 0.929
+  }
+}

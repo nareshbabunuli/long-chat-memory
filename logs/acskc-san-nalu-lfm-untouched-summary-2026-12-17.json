@@ -1,0 +1,153 @@
+{
+  "seeds": [
+    0,
+    1,
+    3,
+    4
+  ],
+  "jobs": 96,
+  "strict": 1.0,
+  "tolerant": 1.0,
+  "baseline_strict_4seed": 0.7083,
+  "baseline_tolerant_4seed": 0.9479000000000001,
+  "per_seed": {
+    "0": {
+      "strict": 1.0,
+      "tolerant": 1.0,
+      "L100_strict": 1.0,
+      "L100_tolerant": 1.0,
+      "L250_strict": 1.0,
+      "L250_tolerant": 1.0,
+      "jobs": 24,
+      "all_concurrent": true,
+      "max_slots": 4,
+      "answer_yes": 24,
+      "answer_no": 0,
+      "heartbeats": 32,
+      "answer_wall_s": 289.6,
+      "total_wall_s": 330.0,
+      "nalu_train_s": 34.1,
+      "parallelism_x": 3.99,
+      "proof": {
+        "endpoint": "http://127.0.0.1:18092 test port only",
+        "health": {
+          "status": "ok"
+        },
+        "total_slots": 4,
+        "n_ctx_per_slot": 2048,
+        "model_path": "/home/ubuntu/models-bench/LFM3-1.7B-QAD-Q4_0.gguf",
+        "model_ftype": "Q4_0"
+      },
+      "wrong_strict": [],
+      "wrong_tolerant": [],
+      "baseline_strict": 0.7083,
+      "baseline_tolerant": 0.9583,
+      "baseline_L250_strict": 0.7143,
+      "baseline_L250_tolerant": 0.9286
+    },
+    "1": {
+      "strict": 1.0,
+      "tolerant": 1.0,
+      "L100_strict": 1.0,
+      "L100_tolerant": 1.0,
+      "L250_strict": 1.0,
+      "L250_tolerant": 1.0,
+      "jobs": 24,
+      "all_concurrent": true,
+      "max_slots": 4,
+      "answer_yes": 24,
+      "answer_no": 0,
+      "heartbeats": 33,
+      "answer_wall_s": 292.1,
+      "total_wall_s": 331.9,
+      "nalu_train_s": 33.5,
+      "parallelism_x": 3.99,
+      "proof": {
+        "endpoint": "http://127.0.0.1:18092 test port only",
+        "health": {
+          "status": "ok"
+        },
+        "total_slots": 4,
+        "n_ctx_per_slot": 2048,
+        "model_path": "/home/ubuntu/models-bench/LFM3-1.7B-QAD-Q4_0.gguf",
+        "model_ftype": "Q4_0"
+      },
+      "wrong_strict": [],
+      "wrong_tolerant": [],
+      "baseline_strict": 0.7083,
+      "baseline_tolerant": 0.9583,
+      "baseline_L250_strict": 0.6429,
+      "baseline_L250_tolerant": 1.0
+    },
+    "3": {
+      "strict": 1.0,
+      "tolerant": 1.0,
+      "L100_strict": 1.0,
+      "L100_tolerant": 1.0,
+      "L250_strict": 1.0,
+      "L250_tolerant": 1.0,
+      "jobs": 24,
+      "all_concurrent": true,
+      "max_slots": 4,
+      "answer_yes": 24,
+      "answer_no": 0,
+      "heartbeats": 32,
+      "answer_wall_s": 290.5,
+      "total_wall_s": 329.5,
+      "nalu_train_s": 34.5,
+      "parallelism_x": 3.99,
+      "proof": {
+        "endpoint": "http://127.0.0.1:18092 test port only",
+        "health": {
+          "status": "ok"
+        },
+        "total_slots": 4,
+        "n_ctx_per_slot": 2048,
+        "model_path": "/home/ubuntu/models-bench/LFM3-1.7B-QAD-Q4_0.gguf",
+        "model_ftype": "Q4_0"
+      },
+      "wrong_strict": [],
+      "wrong_tolerant": [],
+      "baseline_strict": 0.7083,
+      "baseline_tolerant": 0.9167,
+      "baseline_L250_strict": 0.7143,
+      "baseline_L250_tolerant": 0.9286
+    },
+    "4": {
+      "strict": 1.0,
+      "tolerant": 1.0,
+      "L100_strict": 1.0,
+      "L100_tolerant": 1.0,
+      "L250_strict": 1.0,
+      "L250_tolerant": 1.0,
+      "jobs": 24,
+      "all_concurrent": true,
+      "max_slots": 4,
+      "answer_yes": 24,
+      "answer_no": 0,
+      "heartbeats": 32,
+      "answer_wall_s": 290.2,
+      "total_wall_s": 329.3,
+      "nalu_train_s": 33.4,
+      "parallelism_x": 3.99,
+      "proof": {
+        "endpoint": "http://127.0.0.1:18092 test port only",
+        "health": {
+          "status": "ok"
+        },
+        "total_slots": 4,
+        "n_ctx_per_slot": 2048,
+        "model_path": "/home/ubuntu/models-bench/LFM3-1.7B-QAD-Q4_0.gguf",
+        "model_ftype": "Q4_0"
+      },
+      "wrong_strict": [],
+      "wrong_tolerant": [],
+      "baseline_strict": 0.7083,
+      "baseline_tolerant": 0.9583,
+      "baseline_L250_strict": 0.6429,
+      "baseline_L250_tolerant": 1.0
+    }
+  },
+  "frozen_sha256": "6d17312104176bc6c332aab8952e4a3d4f213658c42d67a801788da8eb6e1f04",
+  "caveat": "Untouched seeds 0,1,3,4, same benchmark/template/question types, COPY_EXACTLY system; not general context rot solved"
+}

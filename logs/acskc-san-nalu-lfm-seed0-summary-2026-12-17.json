@@ -1,0 +1,171 @@
+{
+  "proof": {
+    "endpoint": "http://127.0.0.1:18092 test port only",
+    "health": {
+      "status": "ok"
+    },
+    "total_slots": 4,
+    "n_ctx_per_slot": 2048,
+    "model_path": "/home/ubuntu/models-bench/LFM3-1.7B-QAD-Q4_0.gguf",
+    "model_ftype": "Q4_0"
+  },
+  "seed": 0,
+  "jobs": 24,
+  "design": "SAN note+preference/conflict state (L100+L250) + SAN+NALU trained/snapped totals + strict format; no pandas layer, no answer post-processing",
+  "san_wall_s": 6.14,
+  "nalu_train_s": 34.1,
+  "answer_wall_s": 289.6,
+  "total_wall_s": 330.0,
+  "san_labels": {
+    "New fact": 228,
+    "Persistent preference": 2,
+    "Duplicate": 11,
+    "Contradiction/update": 9
+  },
+  "snapshots": {
+    "100": {
+      "state": {
+        "flight": {
+          "current": 80.0,
+          "current_turn": 1,
+          "superseded": [],
+          "stale_repeats": 0,
+          "conflicts": []
+        },
+        "hotel": {
+          "current": 120.0,
+          "current_turn": 61,
+          "superseded": [
+            90.0
+          ],
+          "stale_repeats": 1,
+          "conflicts": []
+        },
+        "budget": {
+          "current": 600.0,
+          "current_turn": 4,
+          "superseded": [],
+          "stale_repeats": 0,
+          "conflicts": []
+        }
+      },
+      "pref": {
+        "current": "vegetarian",
+        "current_turn": 3,
+        "original": "vegetarian",
+        "original_turn": 3
+      }
+    },
+    "250": {
+      "state": {
+        "flight": {
+          "current": 95.0,
+          "current_turn": 121,
+          "superseded": [
+            80.0
+          ],
+          "stale_repeats": 2,
+          "conflicts": []
+        },
+        "hotel": {
+          "current": 120.0,
+          "current_turn": 61,
+          "superseded": [
+            90.0
+          ],
+          "stale_repeats": 7,
+          "conflicts": [
+            {
+              "value": 105.0,
+              "turn": 201,
+              "text": "Another site quotes the hotel at \u20ac105 a night."
+            }
+          ]
+        },
+        "budget": {
+          "current": 600.0,
+          "current_turn": 4,
+          "superseded": [],
+          "stale_repeats": 0,
+          "conflicts": []
+        }
+      },
+      "pref": {
+        "current": "vegetarian",
+        "current_turn": 3,
+        "original": "vegetarian",
+        "original_turn": 3
+      }
+    }
+  },
+  "nalu": {
+    "100": {
+      "flight_current": 80.0,
+      "hotel_current": 120.0,
+      "hotel_original": 90.0,
+      "flight_original": 80.0,
+      "budget": 600.0,
+      "trip_total": 320.0,
+      "hotel_2nights_current": 240.0,
+      "hotel_2nights_original": 180.0,
+      "budget_remaining": 280.0,
+      "ratio": 0.533411,
+      "compute_s": 0.001304,
+      "model_tokens": 0
+    },
+    "250": {
+      "flight_current": 95.0,
+      "hotel_current": 120.0,
+      "hotel_original": 90.0,
+      "flight_original": 80.0,
+      "budget": 600.0,
+      "trip_total": 335.0,
+      "hotel_2nights_current": 240.0,
+      "hotel_2nights_original": 180.0,
+      "budget_remaining": 265.0,
+      "ratio": 0.558407,
+      "compute_s": 0.001306,
+      "model_tokens": 0
+    }
+  },
+  "max_slots_used": 4,
+  "all_concurrent": true,
+  "output_tokens_total": 125,
+  "tok_s_aggregate_output_over_answer_wall": 0.43,
+  "parallelism_x": 3.99,
+  "peak_rss_mb_local": 54.7,
+  "cells": {
+    "L=100": {
+      "n": 10,
+      "strict": 1.0,
+      "tolerant": 1.0,
+      "mean_latency_s": 59.26,
+      "mean_prompt_tokens": 1244.9,
+      "mean_output_tokens": 5.1
+    },
+    "L=250": {
+      "n": 14,
+      "strict": 1.0,
+      "tolerant": 1.0,
+      "mean_latency_s": 40.29,
+      "mean_prompt_tokens": 900.7,
+      "mean_output_tokens": 5.3
+    }
+  },
+  "overall_strict": 1.0,
+  "overall_tolerant": 1.0,
+  "compare_seed2_maths_pandas_numpy": {
+    "strict": 0.708,
+    "tolerant": 0.958,
+    "L250_strict": 0.714,
+    "L250_tolerant": 1.0,
+    "answer_wall_s": 239.2
+  },
+  "compare_seed2_san_hybrid_no_maths": {
+    "strict": 0.667,
+    "tolerant": 0.875
+  },
+  "wrong_strict": [],
+  "wrong_tolerant": [],
+  "caveat": "1 seed (seed2), 250 turns, ctx 8192/2048 per slot; not general context-rot solved"
+}

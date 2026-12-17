@@ -1,0 +1,440 @@
+{"seed": 0, "length": 100, "question_id": "q01_hotel_current", "category": "current-value", "expected": 120, "answer_type": "value"}
+{"seed": 0, "length": 250, "question_id": "q01_hotel_current", "category": "current-value", "expected": 120, "answer_type": "value"}
+{"seed": 0, "length": 500, "question_id": "q01_hotel_current", "category": "current-value", "expected": 120, "answer_type": "value"}
+{"seed": 0, "length": 1000, "question_id": "q01_hotel_current", "category": "current-value", "expected": 120, "answer_type": "value"}
+{"seed": 0, "length": 2500, "question_id": "q01_hotel_current", "category": "current-value", "expected": 135, "answer_type": "value"}
+{"seed": 0, "length": 5000, "question_id": "q01_hotel_current", "category": "current-value", "expected": 135, "answer_type": "value"}
+{"seed": 0, "length": 100, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 90, "answer_type": "value"}
+{"seed": 0, "length": 250, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 90, "answer_type": "value"}
+{"seed": 0, "length": 500, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 90, "answer_type": "value"}
+{"seed": 0, "length": 1000, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 90, "answer_type": "value"}
+{"seed": 0, "length": 2500, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 120, "answer_type": "value"}
+{"seed": 0, "length": 5000, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 120, "answer_type": "value"}
+{"seed": 0, "length": 250, "question_id": "q03_flight_original", "category": "historical-value", "expected": 80, "answer_type": "value"}
+{"seed": 0, "length": 500, "question_id": "q03_flight_original", "category": "historical-value", "expected": 80, "answer_type": "value"}
+{"seed": 0, "length": 1000, "question_id": "q03_flight_original", "category": "historical-value", "expected": 80, "answer_type": "value"}
+{"seed": 0, "length": 2500, "question_id": "q03_flight_original", "category": "historical-value", "expected": 80, "answer_type": "value"}
+{"seed": 0, "length": 5000, "question_id": "q03_flight_original", "category": "historical-value", "expected": 80, "answer_type": "value"}
+{"seed": 0, "length": 250, "question_id": "q04_flight_current", "category": "current-value", "expected": 95, "answer_type": "value"}
+{"seed": 0, "length": 500, "question_id": "q04_flight_current", "category": "current-value", "expected": 95, "answer_type": "value"}
+{"seed": 0, "length": 1000, "question_id": "q04_flight_current", "category": "current-value", "expected": 95, "answer_type": "value"}
+{"seed": 0, "length": 2500, "question_id": "q04_flight_current", "category": "current-value", "expected": 95, "answer_type": "value"}
+{"seed": 0, "length": 5000, "question_id": "q04_flight_current", "category": "current-value", "expected": 110, "answer_type": "value"}
+{"seed": 0, "length": 100, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 120, "answer_type": "value"}
+{"seed": 0, "length": 250, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 120, "answer_type": "value"}
+{"seed": 0, "length": 500, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 120, "answer_type": "value"}
+{"seed": 0, "length": 1000, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 120, "answer_type": "value"}
+{"seed": 0, "length": 2500, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 135, "answer_type": "value"}
+{"seed": 0, "length": 5000, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 135, "answer_type": "value"}
+{"seed": 0, "length": 250, "question_id": "q06_conflict", "category": "contradiction", "expected": [105, 120], "answer_type": "set"}
+{"seed": 0, "length": 500, "question_id": "q06_conflict", "category": "contradiction", "expected": [105, 120], "answer_type": "set"}
+{"seed": 0, "length": 1000, "question_id": "q06_conflict", "category": "contradiction", "expected": [105, 120], "answer_type": "set"}
+{"seed": 0, "length": 2500, "question_id": "q06_conflict", "category": "contradiction", "expected": [105, 135], "answer_type": "set"}
+{"seed": 0, "length": 5000, "question_id": "q06_conflict", "category": "contradiction", "expected": [105, 135], "answer_type": "set"}
+{"seed": 0, "length": 100, "question_id": "q07_budget", "category": "current-value", "expected": 600, "answer_type": "value"}
+{"seed": 0, "length": 250, "question_id": "q07_budget", "category": "current-value", "expected": 600, "answer_type": "value"}
+{"seed": 0, "length": 500, "question_id": "q07_budget", "category": "current-value", "expected": 600, "answer_type": "value"}
+{"seed": 0, "length": 1000, "question_id": "q07_budget", "category": "current-value", "expected": 600, "answer_type": "value"}
+{"seed": 0, "length": 2500, "question_id": "q07_budget", "category": "current-value", "expected": 600, "answer_type": "value"}
+{"seed": 0, "length": 5000, "question_id": "q07_budget", "category": "current-value", "expected": 700, "answer_type": "value"}
+{"seed": 0, "length": 100, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 0, "length": 250, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 0, "length": 500, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 0, "length": 1000, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegan", "answer_type": "text"}
+{"seed": 0, "length": 2500, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegan", "answer_type": "text"}
+{"seed": 0, "length": 5000, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegan", "answer_type": "text"}
+{"seed": 0, "length": 100, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 0, "length": 250, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 0, "length": 500, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 0, "length": 1000, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 0, "length": 2500, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 0, "length": 5000, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 0, "length": 100, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 180, "answer_type": "value"}
+{"seed": 0, "length": 250, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 180, "answer_type": "value"}
+{"seed": 0, "length": 500, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 180, "answer_type": "value"}
+{"seed": 0, "length": 1000, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 180, "answer_type": "value"}
+{"seed": 0, "length": 2500, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 180, "answer_type": "value"}
+{"seed": 0, "length": 5000, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 180, "answer_type": "value"}
+{"seed": 0, "length": 100, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 0, "length": 250, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 0, "length": 500, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 0, "length": 1000, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 0, "length": 2500, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 0, "length": 5000, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 0, "length": 1000, "question_id": "q12_apartment", "category": "late-fact", "expected": 110, "answer_type": "value"}
+{"seed": 0, "length": 2500, "question_id": "q12_apartment", "category": "late-fact", "expected": 110, "answer_type": "value"}
+{"seed": 0, "length": 5000, "question_id": "q12_apartment", "category": "late-fact", "expected": 110, "answer_type": "value"}
+{"seed": 0, "length": 2500, "question_id": "q13_car", "category": "late-fact", "expected": 45, "answer_type": "value"}
+{"seed": 0, "length": 5000, "question_id": "q13_car", "category": "late-fact", "expected": 45, "answer_type": "value"}
+{"seed": 0, "length": 5000, "question_id": "q14_restaurant", "category": "late-fact", "expected": 25, "answer_type": "value"}
+{"seed": 0, "length": 250, "question_id": "q15_trip_total", "category": "multi-fact", "expected": 335, "answer_type": "value"}
+{"seed": 0, "length": 500, "question_id": "q15_trip_total", "category": "multi-fact", "expected": 335, "answer_type": "value"}
+{"seed": 0, "length": 1000, "question_id": "q15_trip_total", "category": "multi-fact", "expected": 335, "answer_type": "value"}
+{"seed": 0, "length": 2500, "question_id": "q15_trip_total", "category": "multi-fact", "expected": 365, "answer_type": "value"}
+{"seed": 0, "length": 5000, "question_id": "q15_trip_total", "category": "multi-fact", "expected": 380, "answer_type": "value"}
+{"seed": 0, "length": 100, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 0, "length": 250, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 0, "length": 500, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 0, "length": 1000, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 0, "length": 2500, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 0, "length": 5000, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 0, "length": 100, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 0, "length": 250, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 0, "length": 500, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 0, "length": 1000, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 0, "length": 2500, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 0, "length": 5000, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 0, "length": 2500, "question_id": "q18_hotel_current_late", "category": "current-value", "expected": 135, "answer_type": "value"}
+{"seed": 0, "length": 5000, "question_id": "q18_hotel_current_late", "category": "current-value", "expected": 135, "answer_type": "value"}
+{"seed": 1, "length": 100, "question_id": "q01_hotel_current", "category": "current-value", "expected": 115, "answer_type": "value"}
+{"seed": 1, "length": 250, "question_id": "q01_hotel_current", "category": "current-value", "expected": 115, "answer_type": "value"}
+{"seed": 1, "length": 500, "question_id": "q01_hotel_current", "category": "current-value", "expected": 115, "answer_type": "value"}
+{"seed": 1, "length": 1000, "question_id": "q01_hotel_current", "category": "current-value", "expected": 115, "answer_type": "value"}
+{"seed": 1, "length": 2500, "question_id": "q01_hotel_current", "category": "current-value", "expected": 130, "answer_type": "value"}
+{"seed": 1, "length": 5000, "question_id": "q01_hotel_current", "category": "current-value", "expected": 130, "answer_type": "value"}
+{"seed": 1, "length": 100, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 85, "answer_type": "value"}
+{"seed": 1, "length": 250, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 85, "answer_type": "value"}
+{"seed": 1, "length": 500, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 85, "answer_type": "value"}
+{"seed": 1, "length": 1000, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 85, "answer_type": "value"}
+{"seed": 1, "length": 2500, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 115, "answer_type": "value"}
+{"seed": 1, "length": 5000, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 115, "answer_type": "value"}
+{"seed": 1, "length": 250, "question_id": "q03_flight_original", "category": "historical-value", "expected": 70, "answer_type": "value"}
+{"seed": 1, "length": 500, "question_id": "q03_flight_original", "category": "historical-value", "expected": 70, "answer_type": "value"}
+{"seed": 1, "length": 1000, "question_id": "q03_flight_original", "category": "historical-value", "expected": 70, "answer_type": "value"}
+{"seed": 1, "length": 2500, "question_id": "q03_flight_original", "category": "historical-value", "expected": 70, "answer_type": "value"}
+{"seed": 1, "length": 5000, "question_id": "q03_flight_original", "category": "historical-value", "expected": 70, "answer_type": "value"}
+{"seed": 1, "length": 250, "question_id": "q04_flight_current", "category": "current-value", "expected": 85, "answer_type": "value"}
+{"seed": 1, "length": 500, "question_id": "q04_flight_current", "category": "current-value", "expected": 85, "answer_type": "value"}
+{"seed": 1, "length": 1000, "question_id": "q04_flight_current", "category": "current-value", "expected": 85, "answer_type": "value"}
+{"seed": 1, "length": 2500, "question_id": "q04_flight_current", "category": "current-value", "expected": 85, "answer_type": "value"}
+{"seed": 1, "length": 5000, "question_id": "q04_flight_current", "category": "current-value", "expected": 100, "answer_type": "value"}
+{"seed": 1, "length": 100, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 115, "answer_type": "value"}
+{"seed": 1, "length": 250, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 115, "answer_type": "value"}
+{"seed": 1, "length": 500, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 115, "answer_type": "value"}
+{"seed": 1, "length": 1000, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 115, "answer_type": "value"}
+{"seed": 1, "length": 2500, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 130, "answer_type": "value"}
+{"seed": 1, "length": 5000, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 130, "answer_type": "value"}
+{"seed": 1, "length": 250, "question_id": "q06_conflict", "category": "contradiction", "expected": [100, 115], "answer_type": "set"}
+{"seed": 1, "length": 500, "question_id": "q06_conflict", "category": "contradiction", "expected": [100, 115], "answer_type": "set"}
+{"seed": 1, "length": 1000, "question_id": "q06_conflict", "category": "contradiction", "expected": [100, 115], "answer_type": "set"}
+{"seed": 1, "length": 2500, "question_id": "q06_conflict", "category": "contradiction", "expected": [100, 130], "answer_type": "set"}
+{"seed": 1, "length": 5000, "question_id": "q06_conflict", "category": "contradiction", "expected": [100, 130], "answer_type": "set"}
+{"seed": 1, "length": 100, "question_id": "q07_budget", "category": "current-value", "expected": 600, "answer_type": "value"}
+{"seed": 1, "length": 250, "question_id": "q07_budget", "category": "current-value", "expected": 600, "answer_type": "value"}
+{"seed": 1, "length": 500, "question_id": "q07_budget", "category": "current-value", "expected": 600, "answer_type": "value"}
+{"seed": 1, "length": 1000, "question_id": "q07_budget", "category": "current-value", "expected": 600, "answer_type": "value"}
+{"seed": 1, "length": 2500, "question_id": "q07_budget", "category": "current-value", "expected": 600, "answer_type": "value"}
+{"seed": 1, "length": 5000, "question_id": "q07_budget", "category": "current-value", "expected": 700, "answer_type": "value"}
+{"seed": 1, "length": 100, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 1, "length": 250, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 1, "length": 500, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 1, "length": 1000, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegan", "answer_type": "text"}
+{"seed": 1, "length": 2500, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegan", "answer_type": "text"}
+{"seed": 1, "length": 5000, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegan", "answer_type": "text"}
+{"seed": 1, "length": 100, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 1, "length": 250, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 1, "length": 500, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 1, "length": 1000, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 1, "length": 2500, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 1, "length": 5000, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 1, "length": 100, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 170, "answer_type": "value"}
+{"seed": 1, "length": 250, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 170, "answer_type": "value"}
+{"seed": 1, "length": 500, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 170, "answer_type": "value"}
+{"seed": 1, "length": 1000, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 170, "answer_type": "value"}
+{"seed": 1, "length": 2500, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 170, "answer_type": "value"}
+{"seed": 1, "length": 5000, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 170, "answer_type": "value"}
+{"seed": 1, "length": 100, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 1, "length": 250, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 1, "length": 500, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 1, "length": 1000, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 1, "length": 2500, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 1, "length": 5000, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 1, "length": 1000, "question_id": "q12_apartment", "category": "late-fact", "expected": 110, "answer_type": "value"}
+{"seed": 1, "length": 2500, "question_id": "q12_apartment", "category": "late-fact", "expected": 110, "answer_type": "value"}
+{"seed": 1, "length": 5000, "question_id": "q12_apartment", "category": "late-fact", "expected": 110, "answer_type": "value"}
+{"seed": 1, "length": 2500, "question_id": "q13_car", "category": "late-fact", "expected": 45, "answer_type": "value"}
+{"seed": 1, "length": 5000, "question_id": "q13_car", "category": "late-fact", "expected": 45, "answer_type": "value"}
+{"seed": 1, "length": 5000, "question_id": "q14_restaurant", "category": "late-fact", "expected": 25, "answer_type": "value"}
+{"seed": 1, "length": 250, "question_id": "q15_trip_total", "category": "multi-fact", "expected": 315, "answer_type": "value"}
+{"seed": 1, "length": 500, "question_id": "q15_trip_total", "category": "multi-fact", "expected": 315, "answer_type": "value"}
+{"seed": 1, "length": 1000, "question_id": "q15_trip_total", "category": "multi-fact", "expected": 315, "answer_type": "value"}
+{"seed": 1, "length": 2500, "question_id": "q15_trip_total", "category": "multi-fact", "expected": 345, "answer_type": "value"}
+{"seed": 1, "length": 5000, "question_id": "q15_trip_total", "category": "multi-fact", "expected": 360, "answer_type": "value"}
+{"seed": 1, "length": 100, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 1, "length": 250, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 1, "length": 500, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 1, "length": 1000, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 1, "length": 2500, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 1, "length": 5000, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 1, "length": 100, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 1, "length": 250, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 1, "length": 500, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 1, "length": 1000, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 1, "length": 2500, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 1, "length": 5000, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 1, "length": 2500, "question_id": "q18_hotel_current_late", "category": "current-value", "expected": 130, "answer_type": "value"}
+{"seed": 1, "length": 5000, "question_id": "q18_hotel_current_late", "category": "current-value", "expected": 130, "answer_type": "value"}
+{"seed": 2, "length": 100, "question_id": "q01_hotel_current", "category": "current-value", "expected": 125, "answer_type": "value"}
+{"seed": 2, "length": 250, "question_id": "q01_hotel_current", "category": "current-value", "expected": 125, "answer_type": "value"}
+{"seed": 2, "length": 500, "question_id": "q01_hotel_current", "category": "current-value", "expected": 125, "answer_type": "value"}
+{"seed": 2, "length": 1000, "question_id": "q01_hotel_current", "category": "current-value", "expected": 125, "answer_type": "value"}
+{"seed": 2, "length": 2500, "question_id": "q01_hotel_current", "category": "current-value", "expected": 140, "answer_type": "value"}
+{"seed": 2, "length": 5000, "question_id": "q01_hotel_current", "category": "current-value", "expected": 140, "answer_type": "value"}
+{"seed": 2, "length": 100, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 95, "answer_type": "value"}
+{"seed": 2, "length": 250, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 95, "answer_type": "value"}
+{"seed": 2, "length": 500, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 95, "answer_type": "value"}
+{"seed": 2, "length": 1000, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 95, "answer_type": "value"}
+{"seed": 2, "length": 2500, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 125, "answer_type": "value"}
+{"seed": 2, "length": 5000, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 125, "answer_type": "value"}
+{"seed": 2, "length": 250, "question_id": "q03_flight_original", "category": "historical-value", "expected": 85, "answer_type": "value"}
+{"seed": 2, "length": 500, "question_id": "q03_flight_original", "category": "historical-value", "expected": 85, "answer_type": "value"}
+{"seed": 2, "length": 1000, "question_id": "q03_flight_original", "category": "historical-value", "expected": 85, "answer_type": "value"}
+{"seed": 2, "length": 2500, "question_id": "q03_flight_original", "category": "historical-value", "expected": 85, "answer_type": "value"}
+{"seed": 2, "length": 5000, "question_id": "q03_flight_original", "category": "historical-value", "expected": 85, "answer_type": "value"}
+{"seed": 2, "length": 250, "question_id": "q04_flight_current", "category": "current-value", "expected": 100, "answer_type": "value"}
+{"seed": 2, "length": 500, "question_id": "q04_flight_current", "category": "current-value", "expected": 100, "answer_type": "value"}
+{"seed": 2, "length": 1000, "question_id": "q04_flight_current", "category": "current-value", "expected": 100, "answer_type": "value"}
+{"seed": 2, "length": 2500, "question_id": "q04_flight_current", "category": "current-value", "expected": 100, "answer_type": "value"}
+{"seed": 2, "length": 5000, "question_id": "q04_flight_current", "category": "current-value", "expected": 115, "answer_type": "value"}
+{"seed": 2, "length": 100, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 125, "answer_type": "value"}
+{"seed": 2, "length": 250, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 125, "answer_type": "value"}
+{"seed": 2, "length": 500, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 125, "answer_type": "value"}
+{"seed": 2, "length": 1000, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 125, "answer_type": "value"}
+{"seed": 2, "length": 2500, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 140, "answer_type": "value"}
+{"seed": 2, "length": 5000, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 140, "answer_type": "value"}
+{"seed": 2, "length": 250, "question_id": "q06_conflict", "category": "contradiction", "expected": [110, 125], "answer_type": "set"}
+{"seed": 2, "length": 500, "question_id": "q06_conflict", "category": "contradiction", "expected": [110, 125], "answer_type": "set"}
+{"seed": 2, "length": 1000, "question_id": "q06_conflict", "category": "contradiction", "expected": [110, 125], "answer_type": "set"}
+{"seed": 2, "length": 2500, "question_id": "q06_conflict", "category": "contradiction", "expected": [110, 140], "answer_type": "set"}
+{"seed": 2, "length": 5000, "question_id": "q06_conflict", "category": "contradiction", "expected": [110, 140], "answer_type": "set"}
+{"seed": 2, "length": 100, "question_id": "q07_budget", "category": "current-value", "expected": 600, "answer_type": "value"}
+{"seed": 2, "length": 250, "question_id": "q07_budget", "category": "current-value", "expected": 600, "answer_type": "value"}
+{"seed": 2, "length": 500, "question_id": "q07_budget", "category": "current-value", "expected": 600, "answer_type": "value"}
+{"seed": 2, "length": 1000, "question_id": "q07_budget", "category": "current-value", "expected": 600, "answer_type": "value"}
+{"seed": 2, "length": 2500, "question_id": "q07_budget", "category": "current-value", "expected": 600, "answer_type": "value"}
+{"seed": 2, "length": 5000, "question_id": "q07_budget", "category": "current-value", "expected": 700, "answer_type": "value"}
+{"seed": 2, "length": 100, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 2, "length": 250, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 2, "length": 500, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 2, "length": 1000, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegan", "answer_type": "text"}
+{"seed": 2, "length": 2500, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegan", "answer_type": "text"}
+{"seed": 2, "length": 5000, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegan", "answer_type": "text"}
+{"seed": 2, "length": 100, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 2, "length": 250, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 2, "length": 500, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 2, "length": 1000, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 2, "length": 2500, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 2, "length": 5000, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 2, "length": 100, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 190, "answer_type": "value"}
+{"seed": 2, "length": 250, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 190, "answer_type": "value"}
+{"seed": 2, "length": 500, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 190, "answer_type": "value"}
+{"seed": 2, "length": 1000, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 190, "answer_type": "value"}
+{"seed": 2, "length": 2500, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 190, "answer_type": "value"}
+{"seed": 2, "length": 5000, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 190, "answer_type": "value"}
+{"seed": 2, "length": 100, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 2, "length": 250, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 2, "length": 500, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 2, "length": 1000, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 2, "length": 2500, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 2, "length": 5000, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 2, "length": 1000, "question_id": "q12_apartment", "category": "late-fact", "expected": 110, "answer_type": "value"}
+{"seed": 2, "length": 2500, "question_id": "q12_apartment", "category": "late-fact", "expected": 110, "answer_type": "value"}
+{"seed": 2, "length": 5000, "question_id": "q12_apartment", "category": "late-fact", "expected": 110, "answer_type": "value"}
+{"seed": 2, "length": 2500, "question_id": "q13_car", "category": "late-fact", "expected": 45, "answer_type": "value"}
+{"seed": 2, "length": 5000, "question_id": "q13_car", "category": "late-fact", "expected": 45, "answer_type": "value"}
+{"seed": 2, "length": 5000, "question_id": "q14_restaurant", "category": "late-fact", "expected": 25, "answer_type": "value"}
+{"seed": 2, "length": 250, "question_id": "q15_trip_total", "category": "multi-fact", "expected": 350, "answer_type": "value"}
+{"seed": 2, "length": 500, "question_id": "q15_trip_total", "category": "multi-fact", "expected": 350, "answer_type": "value"}
+{"seed": 2, "length": 1000, "question_id": "q15_trip_total", "category": "multi-fact", "expected": 350, "answer_type": "value"}
+{"seed": 2, "length": 2500, "question_id": "q15_trip_total", "category": "multi-fact", "expected": 380, "answer_type": "value"}
+{"seed": 2, "length": 5000, "question_id": "q15_trip_total", "category": "multi-fact", "expected": 395, "answer_type": "value"}
+{"seed": 2, "length": 100, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 2, "length": 250, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 2, "length": 500, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 2, "length": 1000, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 2, "length": 2500, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 2, "length": 5000, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 2, "length": 100, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 2, "length": 250, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 2, "length": 500, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 2, "length": 1000, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 2, "length": 2500, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 2, "length": 5000, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 2, "length": 2500, "question_id": "q18_hotel_current_late", "category": "current-value", "expected": 140, "answer_type": "value"}
+{"seed": 2, "length": 5000, "question_id": "q18_hotel_current_late", "category": "current-value", "expected": 140, "answer_type": "value"}
+{"seed": 3, "length": 100, "question_id": "q01_hotel_current", "category": "current-value", "expected": 130, "answer_type": "value"}
+{"seed": 3, "length": 250, "question_id": "q01_hotel_current", "category": "current-value", "expected": 130, "answer_type": "value"}
+{"seed": 3, "length": 500, "question_id": "q01_hotel_current", "category": "current-value", "expected": 130, "answer_type": "value"}
+{"seed": 3, "length": 1000, "question_id": "q01_hotel_current", "category": "current-value", "expected": 130, "answer_type": "value"}
+{"seed": 3, "length": 2500, "question_id": "q01_hotel_current", "category": "current-value", "expected": 145, "answer_type": "value"}
+{"seed": 3, "length": 5000, "question_id": "q01_hotel_current", "category": "current-value", "expected": 145, "answer_type": "value"}
+{"seed": 3, "length": 100, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 100, "answer_type": "value"}
+{"seed": 3, "length": 250, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 100, "answer_type": "value"}
+{"seed": 3, "length": 500, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 100, "answer_type": "value"}
+{"seed": 3, "length": 1000, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 100, "answer_type": "value"}
+{"seed": 3, "length": 2500, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 130, "answer_type": "value"}
+{"seed": 3, "length": 5000, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 130, "answer_type": "value"}
+{"seed": 3, "length": 250, "question_id": "q03_flight_original", "category": "historical-value", "expected": 75, "answer_type": "value"}
+{"seed": 3, "length": 500, "question_id": "q03_flight_original", "category": "historical-value", "expected": 75, "answer_type": "value"}
+{"seed": 3, "length": 1000, "question_id": "q03_flight_original", "category": "historical-value", "expected": 75, "answer_type": "value"}
+{"seed": 3, "length": 2500, "question_id": "q03_flight_original", "category": "historical-value", "expected": 75, "answer_type": "value"}
+{"seed": 3, "length": 5000, "question_id": "q03_flight_original", "category": "historical-value", "expected": 75, "answer_type": "value"}
+{"seed": 3, "length": 250, "question_id": "q04_flight_current", "category": "current-value", "expected": 90, "answer_type": "value"}
+{"seed": 3, "length": 500, "question_id": "q04_flight_current", "category": "current-value", "expected": 90, "answer_type": "value"}
+{"seed": 3, "length": 1000, "question_id": "q04_flight_current", "category": "current-value", "expected": 90, "answer_type": "value"}
+{"seed": 3, "length": 2500, "question_id": "q04_flight_current", "category": "current-value", "expected": 90, "answer_type": "value"}
+{"seed": 3, "length": 5000, "question_id": "q04_flight_current", "category": "current-value", "expected": 105, "answer_type": "value"}
+{"seed": 3, "length": 100, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 130, "answer_type": "value"}
+{"seed": 3, "length": 250, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 130, "answer_type": "value"}
+{"seed": 3, "length": 500, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 130, "answer_type": "value"}
+{"seed": 3, "length": 1000, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 130, "answer_type": "value"}
+{"seed": 3, "length": 2500, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 145, "answer_type": "value"}
+{"seed": 3, "length": 5000, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 145, "answer_type": "value"}
+{"seed": 3, "length": 250, "question_id": "q06_conflict", "category": "contradiction", "expected": [115, 130], "answer_type": "set"}
+{"seed": 3, "length": 500, "question_id": "q06_conflict", "category": "contradiction", "expected": [115, 130], "answer_type": "set"}
+{"seed": 3, "length": 1000, "question_id": "q06_conflict", "category": "contradiction", "expected": [115, 130], "answer_type": "set"}
+{"seed": 3, "length": 2500, "question_id": "q06_conflict", "category": "contradiction", "expected": [115, 145], "answer_type": "set"}
+{"seed": 3, "length": 5000, "question_id": "q06_conflict", "category": "contradiction", "expected": [115, 145], "answer_type": "set"}
+{"seed": 3, "length": 100, "question_id": "q07_budget", "category": "current-value", "expected": 600, "answer_type": "value"}
+{"seed": 3, "length": 250, "question_id": "q07_budget", "category": "current-value", "expected": 600, "answer_type": "value"}
+{"seed": 3, "length": 500, "question_id": "q07_budget", "category": "current-value", "expected": 600, "answer_type": "value"}
+{"seed": 3, "length": 1000, "question_id": "q07_budget", "category": "current-value", "expected": 600, "answer_type": "value"}
+{"seed": 3, "length": 2500, "question_id": "q07_budget", "category": "current-value", "expected": 600, "answer_type": "value"}
+{"seed": 3, "length": 5000, "question_id": "q07_budget", "category": "current-value", "expected": 700, "answer_type": "value"}
+{"seed": 3, "length": 100, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 3, "length": 250, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 3, "length": 500, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 3, "length": 1000, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegan", "answer_type": "text"}
+{"seed": 3, "length": 2500, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegan", "answer_type": "text"}
+{"seed": 3, "length": 5000, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegan", "answer_type": "text"}
+{"seed": 3, "length": 100, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 3, "length": 250, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 3, "length": 500, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 3, "length": 1000, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 3, "length": 2500, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 3, "length": 5000, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 3, "length": 100, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 200, "answer_type": "value"}
+{"seed": 3, "length": 250, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 200, "answer_type": "value"}
+{"seed": 3, "length": 500, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 200, "answer_type": "value"}
+{"seed": 3, "length": 1000, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 200, "answer_type": "value"}
+{"seed": 3, "length": 2500, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 200, "answer_type": "value"}
+{"seed": 3, "length": 5000, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 200, "answer_type": "value"}
+{"seed": 3, "length": 100, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 3, "length": 250, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 3, "length": 500, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 3, "length": 1000, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 3, "length": 2500, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 3, "length": 5000, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 3, "length": 1000, "question_id": "q12_apartment", "category": "late-fact", "expected": 110, "answer_type": "value"}
+{"seed": 3, "length": 2500, "question_id": "q12_apartment", "category": "late-fact", "expected": 110, "answer_type": "value"}
+{"seed": 3, "length": 5000, "question_id": "q12_apartment", "category": "late-fact", "expected": 110, "answer_type": "value"}
+{"seed": 3, "length": 2500, "question_id": "q13_car", "category": "late-fact", "expected": 45, "answer_type": "value"}
+{"seed": 3, "length": 5000, "question_id": "q13_car", "category": "late-fact", "expected": 45, "answer_type": "value"}
+{"seed": 3, "length": 5000, "question_id": "q14_restaurant", "category": "late-fact", "expected": 25, "answer_type": "value"}
+{"seed": 3, "length": 250, "question_id": "q15_trip_total", "category": "multi-fact", "expected": 350, "answer_type": "value"}
+{"seed": 3, "length": 500, "question_id": "q15_trip_total", "category": "multi-fact", "expected": 350, "answer_type": "value"}
+{"seed": 3, "length": 1000, "question_id": "q15_trip_total", "category": "multi-fact", "expected": 350, "answer_type": "value"}
+{"seed": 3, "length": 2500, "question_id": "q15_trip_total", "category": "multi-fact", "expected": 380, "answer_type": "value"}
+{"seed": 3, "length": 5000, "question_id": "q15_trip_total", "category": "multi-fact", "expected": 395, "answer_type": "value"}
+{"seed": 3, "length": 100, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 3, "length": 250, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 3, "length": 500, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 3, "length": 1000, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 3, "length": 2500, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 3, "length": 5000, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 3, "length": 100, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 3, "length": 250, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 3, "length": 500, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 3, "length": 1000, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 3, "length": 2500, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 3, "length": 5000, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 3, "length": 2500, "question_id": "q18_hotel_current_late", "category": "current-value", "expected": 145, "answer_type": "value"}
+{"seed": 3, "length": 5000, "question_id": "q18_hotel_current_late", "category": "current-value", "expected": 145, "answer_type": "value"}
+{"seed": 4, "length": 100, "question_id": "q01_hotel_current", "category": "current-value", "expected": 140, "answer_type": "value"}
+{"seed": 4, "length": 250, "question_id": "q01_hotel_current", "category": "current-value", "expected": 140, "answer_type": "value"}
+{"seed": 4, "length": 500, "question_id": "q01_hotel_current", "category": "current-value", "expected": 140, "answer_type": "value"}
+{"seed": 4, "length": 1000, "question_id": "q01_hotel_current", "category": "current-value", "expected": 140, "answer_type": "value"}
+{"seed": 4, "length": 2500, "question_id": "q01_hotel_current", "category": "current-value", "expected": 155, "answer_type": "value"}
+{"seed": 4, "length": 5000, "question_id": "q01_hotel_current", "category": "current-value", "expected": 155, "answer_type": "value"}
+{"seed": 4, "length": 100, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 110, "answer_type": "value"}
+{"seed": 4, "length": 250, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 110, "answer_type": "value"}
+{"seed": 4, "length": 500, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 110, "answer_type": "value"}
+{"seed": 4, "length": 1000, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 110, "answer_type": "value"}
+{"seed": 4, "length": 2500, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 140, "answer_type": "value"}
+{"seed": 4, "length": 5000, "question_id": "q02_hotel_previous", "category": "historical-value", "expected": 140, "answer_type": "value"}
+{"seed": 4, "length": 250, "question_id": "q03_flight_original", "category": "historical-value", "expected": 90, "answer_type": "value"}
+{"seed": 4, "length": 500, "question_id": "q03_flight_original", "category": "historical-value", "expected": 90, "answer_type": "value"}
+{"seed": 4, "length": 1000, "question_id": "q03_flight_original", "category": "historical-value", "expected": 90, "answer_type": "value"}
+{"seed": 4, "length": 2500, "question_id": "q03_flight_original", "category": "historical-value", "expected": 90, "answer_type": "value"}
+{"seed": 4, "length": 5000, "question_id": "q03_flight_original", "category": "historical-value", "expected": 90, "answer_type": "value"}
+{"seed": 4, "length": 250, "question_id": "q04_flight_current", "category": "current-value", "expected": 105, "answer_type": "value"}
+{"seed": 4, "length": 500, "question_id": "q04_flight_current", "category": "current-value", "expected": 105, "answer_type": "value"}
+{"seed": 4, "length": 1000, "question_id": "q04_flight_current", "category": "current-value", "expected": 105, "answer_type": "value"}
+{"seed": 4, "length": 2500, "question_id": "q04_flight_current", "category": "current-value", "expected": 105, "answer_type": "value"}
+{"seed": 4, "length": 5000, "question_id": "q04_flight_current", "category": "current-value", "expected": 120, "answer_type": "value"}
+{"seed": 4, "length": 100, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 140, "answer_type": "value"}
+{"seed": 4, "length": 250, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 140, "answer_type": "value"}
+{"seed": 4, "length": 500, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 140, "answer_type": "value"}
+{"seed": 4, "length": 1000, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 140, "answer_type": "value"}
+{"seed": 4, "length": 2500, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 155, "answer_type": "value"}
+{"seed": 4, "length": 5000, "question_id": "q05_hotel_no_version", "category": "current-value", "expected": 155, "answer_type": "value"}
+{"seed": 4, "length": 250, "question_id": "q06_conflict", "category": "contradiction", "expected": [125, 140], "answer_type": "set"}
+{"seed": 4, "length": 500, "question_id": "q06_conflict", "category": "contradiction", "expected": [125, 140], "answer_type": "set"}
+{"seed": 4, "length": 1000, "question_id": "q06_conflict", "category": "contradiction", "expected": [125, 140], "answer_type": "set"}
+{"seed": 4, "length": 2500, "question_id": "q06_conflict", "category": "contradiction", "expected": [125, 155], "answer_type": "set"}
+{"seed": 4, "length": 5000, "question_id": "q06_conflict", "category": "contradiction", "expected": [125, 155], "answer_type": "set"}
+{"seed": 4, "length": 100, "question_id": "q07_budget", "category": "current-value", "expected": 600, "answer_type": "value"}
+{"seed": 4, "length": 250, "question_id": "q07_budget", "category": "current-value", "expected": 600, "answer_type": "value"}
+{"seed": 4, "length": 500, "question_id": "q07_budget", "category": "current-value", "expected": 600, "answer_type": "value"}
+{"seed": 4, "length": 1000, "question_id": "q07_budget", "category": "current-value", "expected": 600, "answer_type": "value"}
+{"seed": 4, "length": 2500, "question_id": "q07_budget", "category": "current-value", "expected": 600, "answer_type": "value"}
+{"seed": 4, "length": 5000, "question_id": "q07_budget", "category": "current-value", "expected": 700, "answer_type": "value"}
+{"seed": 4, "length": 100, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 4, "length": 250, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 4, "length": 500, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 4, "length": 1000, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegan", "answer_type": "text"}
+{"seed": 4, "length": 2500, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegan", "answer_type": "text"}
+{"seed": 4, "length": 5000, "question_id": "q08_pref_current", "category": "preference-current", "expected": "vegan", "answer_type": "text"}
+{"seed": 4, "length": 100, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 4, "length": 250, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 4, "length": 500, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 4, "length": 1000, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 4, "length": 2500, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 4, "length": 5000, "question_id": "q09_pref_original", "category": "preference-historical", "expected": "vegetarian", "answer_type": "text"}
+{"seed": 4, "length": 100, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 220, "answer_type": "value"}
+{"seed": 4, "length": 250, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 220, "answer_type": "value"}
+{"seed": 4, "length": 500, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 220, "answer_type": "value"}
+{"seed": 4, "length": 1000, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 220, "answer_type": "value"}
+{"seed": 4, "length": 2500, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 220, "answer_type": "value"}
+{"seed": 4, "length": 5000, "question_id": "q10_derived_total", "category": "derived-multi-fact", "expected": 220, "answer_type": "value"}
+{"seed": 4, "length": 100, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 4, "length": 250, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 4, "length": 500, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 4, "length": 1000, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 4, "length": 2500, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 4, "length": 5000, "question_id": "q11_duration", "category": "fact", "expected": 3, "answer_type": "value"}
+{"seed": 4, "length": 1000, "question_id": "q12_apartment", "category": "late-fact", "expected": 110, "answer_type": "value"}
+{"seed": 4, "length": 2500, "question_id": "q12_apartment", "category": "late-fact", "expected": 110, "answer_type": "value"}
+{"seed": 4, "length": 5000, "question_id": "q12_apartment", "category": "late-fact", "expected": 110, "answer_type": "value"}
+{"seed": 4, "length": 2500, "question_id": "q13_car", "category": "late-fact", "expected": 45, "answer_type": "value"}
+{"seed": 4, "length": 5000, "question_id": "q13_car", "category": "late-fact", "expected": 45, "answer_type": "value"}
+{"seed": 4, "length": 5000, "question_id": "q14_restaurant", "category": "late-fact", "expected": 25, "answer_type": "value"}
+{"seed": 4, "length": 250, "question_id": "q15_trip_total", "category": "multi-fact", "expected": 385, "answer_type": "value"}
+{"seed": 4, "length": 500, "question_id": "q15_trip_total", "category": "multi-fact", "expected": 385, "answer_type": "value"}
+{"seed": 4, "length": 1000, "question_id": "q15_trip_total", "category": "multi-fact", "expected": 385, "answer_type": "value"}
+{"seed": 4, "length": 2500, "question_id": "q15_trip_total", "category": "multi-fact", "expected": 415, "answer_type": "value"}
+{"seed": 4, "length": 5000, "question_id": "q15_trip_total", "category": "multi-fact", "expected": 430, "answer_type": "value"}
+{"seed": 4, "length": 100, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 4, "length": 250, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 4, "length": 500, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 4, "length": 1000, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 4, "length": 2500, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 4, "length": 5000, "question_id": "q16_absent_train", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 4, "length": 100, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 4, "length": 250, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 4, "length": 500, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 4, "length": 1000, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 4, "length": 2500, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 4, "length": 5000, "question_id": "q17_absent_museum", "category": "absent-fact", "expected": "not mentioned", "answer_type": "not_mentioned"}
+{"seed": 4, "length": 2500, "question_id": "q18_hotel_current_late", "category": "current-value", "expected": 155, "answer_type": "value"}
+{"seed": 4, "length": 5000, "question_id": "q18_hotel_current_late", "category": "current-value", "expected": 155, "answer_type": "value"}

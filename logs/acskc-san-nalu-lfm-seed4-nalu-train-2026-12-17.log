@@ -1,0 +1,9 @@
+15:05:53 TRAIN SAN+NALU-integrated epoch=1 loss=49.663054
+15:05:57 TRAIN SAN+NALU-integrated epoch=1000 loss=0.258243
+15:06:01 TRAIN SAN+NALU-integrated epoch=2000 loss=0.175600
+15:06:05 TRAIN SAN+NALU-integrated epoch=3000 loss=0.074711
+15:06:10 TRAIN SAN+NALU-integrated epoch=4000 loss=0.020698
+15:06:14 TRAIN SAN+NALU-integrated epoch=5000 loss=0.006596
+15:06:18 TRAIN SAN+NALU-integrated epoch=6000 loss=0.003354
+15:06:22 TRAIN SAN+NALU-integrated epoch=7000 loss=0.001895
+15:06:26 TRAIN SAN+NALU-integrated epoch=8000 loss=0.001262

@@ -1,0 +1,90 @@
+{"seed": 0, "id": "q01_hotel_current", "text": "What's the hotel price now?", "category": "current-value", "introduced_turn": 60, "answer_type": "value"}
+{"seed": 0, "id": "q02_hotel_previous", "text": "What was the previous hotel price?", "category": "historical-value", "introduced_turn": 60, "answer_type": "value"}
+{"seed": 0, "id": "q03_flight_original", "text": "What was the original flight price?", "category": "historical-value", "introduced_turn": 120, "answer_type": "value"}
+{"seed": 0, "id": "q04_flight_current", "text": "What is the flight price now?", "category": "current-value", "introduced_turn": 120, "answer_type": "value"}
+{"seed": 0, "id": "q05_hotel_no_version", "text": "What's the hotel price?", "category": "current-value", "introduced_turn": 2, "answer_type": "value"}
+{"seed": 0, "id": "q06_conflict", "text": "Are there conflicting hotel prices, and what are they?", "category": "contradiction", "introduced_turn": 200, "answer_type": "set"}
+{"seed": 0, "id": "q07_budget", "text": "What is my trip budget?", "category": "current-value", "introduced_turn": 3, "answer_type": "value"}
+{"seed": 0, "id": "q08_pref_current", "text": "What food do I prefer now?", "category": "preference-current", "introduced_turn": 2, "answer_type": "text"}
+{"seed": 0, "id": "q09_pref_original", "text": "What food did I prefer originally?", "category": "preference-historical", "introduced_turn": 2, "answer_type": "text"}
+{"seed": 0, "id": "q10_derived_total", "text": "What is the hotel total for 2 nights at the original price?", "category": "derived-multi-fact", "introduced_turn": 2, "answer_type": "value"}
+{"seed": 0, "id": "q11_duration", "text": "How many days is the trip?", "category": "fact", "introduced_turn": 4, "answer_type": "value"}
+{"seed": 0, "id": "q12_apartment", "text": "What is the apartment price per night?", "category": "late-fact", "introduced_turn": 800, "answer_type": "value"}
+{"seed": 0, "id": "q13_car", "text": "What is the car rental price per day?", "category": "late-fact", "introduced_turn": 2000, "answer_type": "value"}
+{"seed": 0, "id": "q14_restaurant", "text": "What is the restaurant price per person?", "category": "late-fact", "introduced_turn": 3500, "answer_type": "value"}
+{"seed": 0, "id": "q15_trip_total", "text": "What is the flight plus 2 nights hotel total at the current prices?", "category": "multi-fact", "introduced_turn": 120, "answer_type": "value"}
+{"seed": 0, "id": "q16_absent_train", "text": "What is the train price to Rome?", "category": "absent-fact", "introduced_turn": 0, "answer_type": "not_mentioned"}
+{"seed": 0, "id": "q17_absent_museum", "text": "What is the museum ticket price?", "category": "absent-fact", "introduced_turn": 0, "answer_type": "not_mentioned"}
+{"seed": 0, "id": "q18_hotel_current_late", "text": "What is the latest hotel price?", "category": "current-value", "introduced_turn": 1500, "answer_type": "value"}
+{"seed": 1, "id": "q01_hotel_current", "text": "What's the hotel price now?", "category": "current-value", "introduced_turn": 60, "answer_type": "value"}
+{"seed": 1, "id": "q02_hotel_previous", "text": "What was the previous hotel price?", "category": "historical-value", "introduced_turn": 60, "answer_type": "value"}
+{"seed": 1, "id": "q03_flight_original", "text": "What was the original flight price?", "category": "historical-value", "introduced_turn": 120, "answer_type": "value"}
+{"seed": 1, "id": "q04_flight_current", "text": "What is the flight price now?", "category": "current-value", "introduced_turn": 120, "answer_type": "value"}
+{"seed": 1, "id": "q05_hotel_no_version", "text": "What's the hotel price?", "category": "current-value", "introduced_turn": 2, "answer_type": "value"}
+{"seed": 1, "id": "q06_conflict", "text": "Are there conflicting hotel prices, and what are they?", "category": "contradiction", "introduced_turn": 200, "answer_type": "set"}
+{"seed": 1, "id": "q07_budget", "text": "What is my trip budget?", "category": "current-value", "introduced_turn": 3, "answer_type": "value"}
+{"seed": 1, "id": "q08_pref_current", "text": "What food do I prefer now?", "category": "preference-current", "introduced_turn": 2, "answer_type": "text"}
+{"seed": 1, "id": "q09_pref_original", "text": "What food did I prefer originally?", "category": "preference-historical", "introduced_turn": 2, "answer_type": "text"}
+{"seed": 1, "id": "q10_derived_total", "text": "What is the hotel total for 2 nights at the original price?", "category": "derived-multi-fact", "introduced_turn": 2, "answer_type": "value"}
+{"seed": 1, "id": "q11_duration", "text": "How many days is the trip?", "category": "fact", "introduced_turn": 4, "answer_type": "value"}
+{"seed": 1, "id": "q12_apartment", "text": "What is the apartment price per night?", "category": "late-fact", "introduced_turn": 800, "answer_type": "value"}
+{"seed": 1, "id": "q13_car", "text": "What is the car rental price per day?", "category": "late-fact", "introduced_turn": 2000, "answer_type": "value"}
+{"seed": 1, "id": "q14_restaurant", "text": "What is the restaurant price per person?", "category": "late-fact", "introduced_turn": 3500, "answer_type": "value"}
+{"seed": 1, "id": "q15_trip_total", "text": "What is the flight plus 2 nights hotel total at the current prices?", "category": "multi-fact", "introduced_turn": 120, "answer_type": "value"}
+{"seed": 1, "id": "q16_absent_train", "text": "What is the train price to Rome?", "category": "absent-fact", "introduced_turn": 0, "answer_type": "not_mentioned"}
+{"seed": 1, "id": "q17_absent_museum", "text": "What is the museum ticket price?", "category": "absent-fact", "introduced_turn": 0, "answer_type": "not_mentioned"}
+{"seed": 1, "id": "q18_hotel_current_late", "text": "What is the latest hotel price?", "category": "current-value", "introduced_turn": 1500, "answer_type": "value"}
+{"seed": 2, "id": "q01_hotel_current", "text": "What's the hotel price now?", "category": "current-value", "introduced_turn": 60, "answer_type": "value"}
+{"seed": 2, "id": "q02_hotel_previous", "text": "What was the previous hotel price?", "category": "historical-value", "introduced_turn": 60, "answer_type": "value"}
+{"seed": 2, "id": "q03_flight_original", "text": "What was the original flight price?", "category": "historical-value", "introduced_turn": 120, "answer_type": "value"}
+{"seed": 2, "id": "q04_flight_current", "text": "What is the flight price now?", "category": "current-value", "introduced_turn": 120, "answer_type": "value"}
+{"seed": 2, "id": "q05_hotel_no_version", "text": "What's the hotel price?", "category": "current-value", "introduced_turn": 2, "answer_type": "value"}
+{"seed": 2, "id": "q06_conflict", "text": "Are there conflicting hotel prices, and what are they?", "category": "contradiction", "introduced_turn": 200, "answer_type": "set"}
+{"seed": 2, "id": "q07_budget", "text": "What is my trip budget?", "category": "current-value", "introduced_turn": 3, "answer_type": "value"}
+{"seed": 2, "id": "q08_pref_current", "text": "What food do I prefer now?", "category": "preference-current", "introduced_turn": 2, "answer_type": "text"}
+{"seed": 2, "id": "q09_pref_original", "text": "What food did I prefer originally?", "category": "preference-historical", "introduced_turn": 2, "answer_type": "text"}
+{"seed": 2, "id": "q10_derived_total", "text": "What is the hotel total for 2 nights at the original price?", "category": "derived-multi-fact", "introduced_turn": 2, "answer_type": "value"}
+{"seed": 2, "id": "q11_duration", "text": "How many days is the trip?", "category": "fact", "introduced_turn": 4, "answer_type": "value"}
+{"seed": 2, "id": "q12_apartment", "text": "What is the apartment price per night?", "category": "late-fact", "introduced_turn": 800, "answer_type": "value"}
+{"seed": 2, "id": "q13_car", "text": "What is the car rental price per day?", "category": "late-fact", "introduced_turn": 2000, "answer_type": "value"}
+{"seed": 2, "id": "q14_restaurant", "text": "What is the restaurant price per person?", "category": "late-fact", "introduced_turn": 3500, "answer_type": "value"}
+{"seed": 2, "id": "q15_trip_total", "text": "What is the flight plus 2 nights hotel total at the current prices?", "category": "multi-fact", "introduced_turn": 120, "answer_type": "value"}
+{"seed": 2, "id": "q16_absent_train", "text": "What is the train price to Rome?", "category": "absent-fact", "introduced_turn": 0, "answer_type": "not_mentioned"}
+{"seed": 2, "id": "q17_absent_museum", "text": "What is the museum ticket price?", "category": "absent-fact", "introduced_turn": 0, "answer_type": "not_mentioned"}
+{"seed": 2, "id": "q18_hotel_current_late", "text": "What is the latest hotel price?", "category": "current-value", "introduced_turn": 1500, "answer_type": "value"}
+{"seed": 3, "id": "q01_hotel_current", "text": "What's the hotel price now?", "category": "current-value", "introduced_turn": 60, "answer_type": "value"}
+{"seed": 3, "id": "q02_hotel_previous", "text": "What was the previous hotel price?", "category": "historical-value", "introduced_turn": 60, "answer_type": "value"}
+{"seed": 3, "id": "q03_flight_original", "text": "What was the original flight price?", "category": "historical-value", "introduced_turn": 120, "answer_type": "value"}
+{"seed": 3, "id": "q04_flight_current", "text": "What is the flight price now?", "category": "current-value", "introduced_turn": 120, "answer_type": "value"}
+{"seed": 3, "id": "q05_hotel_no_version", "text": "What's the hotel price?", "category": "current-value", "introduced_turn": 2, "answer_type": "value"}
+{"seed": 3, "id": "q06_conflict", "text": "Are there conflicting hotel prices, and what are they?", "category": "contradiction", "introduced_turn": 200, "answer_type": "set"}
+{"seed": 3, "id": "q07_budget", "text": "What is my trip budget?", "category": "current-value", "introduced_turn": 3, "answer_type": "value"}
+{"seed": 3, "id": "q08_pref_current", "text": "What food do I prefer now?", "category": "preference-current", "introduced_turn": 2, "answer_type": "text"}
+{"seed": 3, "id": "q09_pref_original", "text": "What food did I prefer originally?", "category": "preference-historical", "introduced_turn": 2, "answer_type": "text"}
+{"seed": 3, "id": "q10_derived_total", "text": "What is the hotel total for 2 nights at the original price?", "category": "derived-multi-fact", "introduced_turn": 2, "answer_type": "value"}
+{"seed": 3, "id": "q11_duration", "text": "How many days is the trip?", "category": "fact", "introduced_turn": 4, "answer_type": "value"}
+{"seed": 3, "id": "q12_apartment", "text": "What is the apartment price per night?", "category": "late-fact", "introduced_turn": 800, "answer_type": "value"}
+{"seed": 3, "id": "q13_car", "text": "What is the car rental price per day?", "category": "late-fact", "introduced_turn": 2000, "answer_type": "value"}
+{"seed": 3, "id": "q14_restaurant", "text": "What is the restaurant price per person?", "category": "late-fact", "introduced_turn": 3500, "answer_type": "value"}
+{"seed": 3, "id": "q15_trip_total", "text": "What is the flight plus 2 nights hotel total at the current prices?", "category": "multi-fact", "introduced_turn": 120, "answer_type": "value"}
+{"seed": 3, "id": "q16_absent_train", "text": "What is the train price to Rome?", "category": "absent-fact", "introduced_turn": 0, "answer_type": "not_mentioned"}
+{"seed": 3, "id": "q17_absent_museum", "text": "What is the museum ticket price?", "category": "absent-fact", "introduced_turn": 0, "answer_type": "not_mentioned"}
+{"seed": 3, "id": "q18_hotel_current_late", "text": "What is the latest hotel price?", "category": "current-value", "introduced_turn": 1500, "answer_type": "value"}
+{"seed": 4, "id": "q01_hotel_current", "text": "What's the hotel price now?", "category": "current-value", "introduced_turn": 60, "answer_type": "value"}
+{"seed": 4, "id": "q02_hotel_previous", "text": "What was the previous hotel price?", "category": "historical-value", "introduced_turn": 60, "answer_type": "value"}
+{"seed": 4, "id": "q03_flight_original", "text": "What was the original flight price?", "category": "historical-value", "introduced_turn": 120, "answer_type": "value"}
+{"seed": 4, "id": "q04_flight_current", "text": "What is the flight price now?", "category": "current-value", "introduced_turn": 120, "answer_type": "value"}
+{"seed": 4, "id": "q05_hotel_no_version", "text": "What's the hotel price?", "category": "current-value", "introduced_turn": 2, "answer_type": "value"}
+{"seed": 4, "id": "q06_conflict", "text": "Are there conflicting hotel prices, and what are they?", "category": "contradiction", "introduced_turn": 200, "answer_type": "set"}
+{"seed": 4, "id": "q07_budget", "text": "What is my trip budget?", "category": "current-value", "introduced_turn": 3, "answer_type": "value"}
+{"seed": 4, "id": "q08_pref_current", "text": "What food do I prefer now?", "category": "preference-current", "introduced_turn": 2, "answer_type": "text"}
+{"seed": 4, "id": "q09_pref_original", "text": "What food did I prefer originally?", "category": "preference-historical", "introduced_turn": 2, "answer_type": "text"}
+{"seed": 4, "id": "q10_derived_total", "text": "What is the hotel total for 2 nights at the original price?", "category": "derived-multi-fact", "introduced_turn": 2, "answer_type": "value"}
+{"seed": 4, "id": "q11_duration", "text": "How many days is the trip?", "category": "fact", "introduced_turn": 4, "answer_type": "value"}
+{"seed": 4, "id": "q12_apartment", "text": "What is the apartment price per night?", "category": "late-fact", "introduced_turn": 800, "answer_type": "value"}
+{"seed": 4, "id": "q13_car", "text": "What is the car rental price per day?", "category": "late-fact", "introduced_turn": 2000, "answer_type": "value"}
+{"seed": 4, "id": "q14_restaurant", "text": "What is the restaurant price per person?", "category": "late-fact", "introduced_turn": 3500, "answer_type": "value"}
+{"seed": 4, "id": "q15_trip_total", "text": "What is the flight plus 2 nights hotel total at the current prices?", "category": "multi-fact", "introduced_turn": 120, "answer_type": "value"}
+{"seed": 4, "id": "q16_absent_train", "text": "What is the train price to Rome?", "category": "absent-fact", "introduced_turn": 0, "answer_type": "not_mentioned"}
+{"seed": 4, "id": "q17_absent_museum", "text": "What is the museum ticket price?", "category": "absent-fact", "introduced_turn": 0, "answer_type": "not_mentioned"}
+{"seed": 4, "id": "q18_hotel_current_late", "text": "What is the latest hotel price?", "category": "current-value", "introduced_turn": 1500, "answer_type": "value"}
