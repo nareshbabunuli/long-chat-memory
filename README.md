@@ -16,8 +16,12 @@ real LFM3-1.7B, 4-way concurrent (`--parallel 4 --cont-batching`), ctx 2048/slot
 
 | System | Strict | Tolerant |
 |---|---|---|
-| SAN hybrid baseline (seeds 0,1,3,4) | 70.8% | 94.8% |
+| Baseline, no filter (seed 0) | 58.3% | 87.5% |
+| SAN hybrid (5 seeds) | 70.0% | 93.3% |
 | **SAN+NALU+LFM, untouched seeds 0,1,3,4** | **100% (96/96)** | **100% (96/96)** |
+
+For an apples-to-apples subset comparison, the SAN hybrid on seeds 0,1,3,4
+alone was 70.8% strict / 94.8% tolerant.
 
 Seed 2 was used for tuning (4 iterations, logs included) and also reached
 100/100; seeds 0, 1, 3, 4 were run afterwards with the frozen script and no
